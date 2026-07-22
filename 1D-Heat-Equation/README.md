@@ -10,19 +10,16 @@ The objective of this project is to solve the transient 1D heat conduction equat
 
 The transient heat conduction equation is
 
-\[
-\frac{\partial T}{\partial t}
-=
-\alpha
-\frac{\partial^2T}{\partial x^2}
-\]
+$$
+\frac{\partial T}{\partial t} = \alpha \frac{\partial^2 T}{\partial x^2}
+$$
 
 where
 
-- \(T\) = Temperature
-- \(t\) = Time
-- \(x\) = Position along the rod
-- \(\alpha\) = Thermal diffusivity
+- $T$ = Temperature
+- $t$ = Time
+- $x$ = Position along the rod
+- $\alpha$ = Thermal diffusivity
 
 ---
 
@@ -44,32 +41,21 @@ I used the **Forward Time Centered Space (FTCS)** finite difference method.
 
 The update equation used in the program is
 
-\[
-T_i^{n+1}
-=
-T_i^n
-+
-r
-\left(
-T_{i+1}^n
--
-2T_i^n
-+
-T_{i-1}^n
-\right)
-\]
+$$
+T_i^{n+1} = T_i^n + r \left( T_{i+1}^n - 2T_i^n + T_{i-1}^n \right)
+$$
 
 where
 
-\[
-r=\frac{\alpha\Delta t}{\Delta x^2}
-\]
+$$
+r = \frac{\alpha \Delta t}{\Delta x^2}
+$$
 
 Since FTCS is an explicit method, it is only stable when
 
-\[
+$$
 r \le 0.5
-\]
+$$
 
 The program checks this condition before starting the simulation.
 
@@ -110,7 +96,7 @@ The program prints the simulation parameters such as
 
 It also generates the temperature distribution at different time steps and saves the figure in
 
-```
+```text
 output/temperature_profile.png
 ```
 
@@ -118,21 +104,10 @@ output/temperature_profile.png
 
 ## What I Learned
 
-Through this project I learned
+Through this project I learned:
 
 - How the 1D heat equation is solved numerically.
 - Basics of the FTCS finite difference method.
-- Why the stability condition \(r \le 0.5\) is important.
+- Why the stability condition $r \le 0.5$ is important.
 - Using NumPy for numerical calculations.
 - Plotting simulation results with Matplotlib.
-
----
-
-## Future Work
-
-Some improvements I want to add in the future are
-
-- Implicit finite difference method
-- Comparison with the analytical solution
-- 2D heat equation solver
-- Convection–diffusion problems
