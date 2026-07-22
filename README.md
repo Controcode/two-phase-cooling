@@ -1,16 +1,8 @@
 # Two-Phase Cooling Learning Repository
 
-This repository contains my learning projects related to heat transfer, thermal engineering, and numerical methods.
+This repository contains small projects and notes that I am building while learning heat transfer, numerical methods, and thermal engineering.
 
-My long-term goal is to understand how two-phase cooling systems work and gradually build small simulation projects using Python before moving to CFD and more advanced topics.
-
----
-
-## Why I Started This Repository
-
-I created this repository to learn heat transfer through implementation rather than only reading textbooks.
-
-Instead of directly jumping into CFD or two-phase flow, I want to build a strong foundation by implementing simple numerical models first and then gradually move towards more complex thermal systems.
+The main objective is to study the fundamentals first and gradually move towards more advanced topics related to two-phase cooling and thermal system simulation.
 
 ---
 
@@ -18,42 +10,43 @@ Instead of directly jumping into CFD or two-phase flow, I want to build a strong
 
 ### Level 1 – Heat Transfer Fundamentals
 
-- Fourier's Law
-- Thermal Conductivity and Thermal Diffusivity
-- 1D Heat Equation
-- Finite Difference Method (FTCS)
-- Numerical Stability
+* Fourier's Law
+* Thermal Conductivity
+* Thermal Diffusivity
+* 1D Heat Equation
+* FTCS Method
+* Stability Condition
 
 ### Level 2 – Thermodynamics
 
-- First Law of Thermodynamics
-- Energy Equation
-- Phase Change
-- Boiling
-- Condensation
-- Latent Heat
+* First Law of Thermodynamics
+* Energy Equation
+* Phase Change
+* Boiling
+* Condensation
+* Latent Heat
 
 ### Level 3 – Fluid Mechanics
 
-- Reynolds Number
-- Nusselt Number
-- Prandtl Number
-- Pressure Drop
-- Two-Phase Flow Regimes
+* Reynolds Number
+* Nusselt Number
+* Prandtl Number
+* Pressure Drop
+* Two-Phase Flow
 
 ### Level 4 – Cooling Systems
 
-- Cold Plates
-- Microchannel Cooling
-- Heat Exchangers
-- Immersion Cooling
+* Cold Plates
+* Microchannel Cooling
+* Heat Exchangers
+* Immersion Cooling
 
 ### Level 5 – Numerical Simulation
 
-- Finite Volume Method
-- CFD Fundamentals
-- OpenFOAM
-- PINNs for Heat Transfer
+* Finite Volume Method
+* CFD Basics
+* OpenFOAM
+* PINNs for Heat Transfer
 
 ---
 
@@ -76,29 +69,29 @@ two-phase-cooling/
 
 ## Current Progress
 
-- ✅ 1D Heat Equation Solver (FTCS Method)
+* 1D Heat Equation Solver (FTCS)
 
 ---
 
-## Planned Projects
+## Planned Modules
 
-- 2D Heat Equation
-- Implicit Finite Difference Method
-- Heat Exchanger Calculations
-- Microchannel Pressure Drop
-- Convection–Diffusion Solver
-- Phase Change Simulation
+* 2D Heat Equation
+* Implicit Finite Difference Method
+* Heat Exchanger Calculations
+* Microchannel Pressure Drop
+* Convection–Diffusion Solver
+* Simple Phase Change Model
 
 ---
 
 ## Technologies Used
 
-- Python
-- NumPy
-- Matplotlib
+* Python
+* NumPy
+* Matplotlib
 
 ---
 
 ## Note
 
-This repository is a personal learning project. As I continue studying thermal engineering and numerical methods, I'll keep adding new simulations and improving the existing ones.
+This repository will be updated as new topics and projects are completed. The roadmap may also change as I continue exploring heat transfer and thermal engineering.
